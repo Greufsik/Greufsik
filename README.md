@@ -1,12 +1,72 @@
-- 👋 Hi, I’m @Greufsik
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+<div align="center">
 
-<!---
-Greufsik/Greufsik is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# Greufsik
+
+Разрабатываю свои проекты, сервисы и инструменты.
+
+</div>
+
+## Обо мне
+
+В основном занимаюсь веб-разработкой и собственными продуктами.
+
+Интересуюсь:
+
+- веб-сервисами и интерфейсами;
+- backend-разработкой;
+- AI и LLM;
+- агентными инструментами для разработки;
+- машинным обучением;
+- инфраструктурой и self-hosted сервисами.
+
+Стараюсь не ограничиваться одной частью проекта: могу заниматься интерфейсом, архитектурой, backend'ом и развёртыванием.
+
+## Сейчас
+
+Основной проект — **Yange**.
+
+Развиваю экосистему сервисов с общей дизайн-системой и инфраструктурой:
+
+`Search` · `AI` · `ID` · `LMS`
+
+Параллельно экспериментирую с AI-инструментами для разработки, агентами и удалённой работой с IDE.
+
+## Стек
+
+```text
+TypeScript
+JavaScript
+Python
+
+React
+Next.js
+Node.js
+
+REST API
+WebSocket
+
+Git
+Docker
+Linux
+```
+
+## Изучаю
+
+Сейчас глубже разбираюсь в:
+
+- Machine Learning;
+- LLM и AI Agents;
+- архитектуре больших приложений;
+- разработке собственных developer tools.
+
+## Связь
+
+Если хочешь обсудить проект или совместную разработку — можно написать мне через GitHub.
+
+---
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Greufsik&show_icons=true&hide_title=true&hide_border=true)
+
+</div>
