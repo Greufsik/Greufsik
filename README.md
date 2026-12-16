@@ -1,72 +1,15 @@
-<div align="center">
+![GreufsSystems — Frontend developer and UI designer](./cover.png)
 
-# Greufsik
+I design and build websites and desktop tools. I like working on the little things you feel when you use an interface — how a menu opens, where focus lands, and how a layout changes on a smaller screen.
 
-Разрабатываю свои проекты, сервисы и инструменты.
+## Selected work
 
-</div>
+| Project | What I'm building |
+| :--- | :--- |
+| **Yange Studio** | A design and development studio. I'm building the portfolio and a project brief that helps clients describe what they need. |
+| **Yange UI Kit** | A component playground where I can try the same controls in light and dark themes before using them in a project. |
+| **TahoeDock** | A macOS-inspired dock for Windows. I'm tuning icon spacing, context menus, and the way the Downloads stack opens. |
 
-## Обо мне
+## Currently exploring
 
-В основном занимаюсь веб-разработкой и собственными продуктами.
-
-Интересуюсь:
-
-- веб-сервисами и интерфейсами;
-- backend-разработкой;
-- AI и LLM;
-- агентными инструментами для разработки;
-- машинным обучением;
-- инфраструктурой и self-hosted сервисами.
-
-Стараюсь не ограничиваться одной частью проекта: могу заниматься интерфейсом, архитектурой, backend'ом и развёртыванием.
-
-## Сейчас
-
-Основной проект — **Yange**.
-
-Развиваю экосистему сервисов с общей дизайн-системой и инфраструктурой:
-
-`Search` · `AI` · `ID` · `LMS`
-
-Параллельно экспериментирую с AI-инструментами для разработки, агентами и удалённой работой с IDE.
-
-## Стек
-
-```text
-TypeScript
-JavaScript
-Python
-
-React
-Next.js
-Node.js
-
-REST API
-WebSocket
-
-Git
-Docker
-Linux
-```
-
-## Изучаю
-
-Сейчас глубже разбираюсь в:
-
-- Machine Learning;
-- LLM и AI Agents;
-- архитектуре больших приложений;
-- разработке собственных developer tools.
-
-## Связь
-
-Если хочешь обсудить проект или совместную разработку — можно написать мне через GitHub.
-
----
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Greufsik&show_icons=true&hide_title=true&hide_border=true)
-
-</div>
+How much motion does a menu need? I'm experimenting with timing and easing so each interaction feels quick, even when you repeat it all day.
