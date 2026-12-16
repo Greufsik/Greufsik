@@ -1,15 +1,7 @@
-![GreufsSystems — Frontend developer and UI designer](./cover.png)
+# Greufs
 
-I design and build websites and desktop tools. I like working on the little things you feel when you use an interface — how a menu opens, where focus lands, and how a layout changes on a smaller screen.
+I build software and design digital experiences.
 
-## Selected work
+Interested in software engineering, artificial intelligence, human–computer interaction, and the future of personal computing.
 
-| Project | What I'm building |
-| :--- | :--- |
-| **Yange Studio** | A design and development studio. I'm building the portfolio and a project brief that helps clients describe what they need. |
-| **Yange UI Kit** | A component playground where I can try the same controls in light and dark themes before using them in a project. |
-| **TahoeDock** | A macOS-inspired dock for Windows. I'm tuning icon spacing, context menus, and the way the Downloads stack opens. |
-
-## Currently exploring
-
-How much motion does a menu need? I'm experimenting with timing and easing so each interaction feels quick, even when you repeat it all day.
+I care about simplicity, craftsmanship, and how technology feels to use.
