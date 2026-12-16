@@ -1,3 +1,5 @@
+<img src="./banner.png" alt="Yange" width="100%" />
+
 # Greufs
 
 I build software and design digital experiences.
